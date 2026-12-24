@@ -1,0 +1,1 @@
+{"name":"csv-drift-lens","version":"0.1.0","description":"Compare CSV schemas for data pipeline drift","type":"module","bin":{"csv-drift-lens":"./src/cli.js"},"files":["src","README.md","LICENSE"],"engines":{"node":">=20"},"scripts":{"test":"node --test","ci":"node --check src/cli.js && node --check src/index.js && node --test"},"license":"MIT"}
